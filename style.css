@@ -1,0 +1,26 @@
+body{
+    /* iniciando o nosso css */
+    /* alterar a cor de fundo do site*/
+    background-color: rgba(240, 153, 234, 0.996);
+    /* alterar a familia da fonte */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+ol{
+    /* retira o estilo da lista */
+    list-style: none;
+    /* comando para deixar a tela flexivel*/
+    display: flex;
+}
+
+ol li{
+    /* comando usa para dar um espaço entre itens*/
+    margin: 10px;
+}
+a{
+    /* retira o sublinhado do texto*/
+    text-decoration: none;
+    /* altera o tamanho da fonte*/
+    font-size: 30px;
+    color: rgb(39, 1, 91);
+}
